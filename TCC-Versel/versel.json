@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/View/index.php"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/$1"
+    }
+  ],
+  "functions": {
+    "api/**/*.php": {
+      "runtime": "vercel-php@0.4.0"
+    }
+  }
+}
